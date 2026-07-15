@@ -1,48 +1,91 @@
 # Hi, I'm Devender Kumar 👋
 
-Mathematics and Computing graduate from NIT Hamirpur with an interest in Machine Learning, Artificial Intelligence, and Software Development.
+🎓 Mathematics and Computing graduate from **NIT Hamirpur** with a strong interest in **Machine Learning, Artificial Intelligence, and Software Development**.
+
+I enjoy working on real-world problems involving data, machine learning, and intelligent systems. My projects span **time-series forecasting, document intelligence, classification, and core computer science concepts**.
 
 ## 👨‍💻 About Me
 
-- 🎓 Mathematics and Computing graduate from NIT Hamirpur
+- 🎓 B.Tech in Mathematics and Computing from NIT Hamirpur
 - 🤖 Interested in Machine Learning and Artificial Intelligence
-- 💻 Working with Python and C++
 - 📊 Experience with time-series forecasting and classification problems
+- 🧠 Exploring deep learning and computer vision
+- 💻 Strong interest in Python and problem solving
 - 🌱 Currently strengthening my ML and software development skills
 
 ## 🚀 Featured Projects
 
 ### 📄 Document Metadata Extraction
-AI-powered metadata extraction system for contracts and documents using Gemini LLM and OCR.
 
-### ⚡ Power System Load Prediction
-Machine learning system for classifying industrial power system load conditions using time-based validation.
+AI-powered system for extracting structured metadata from contracts and documents using **Gemini LLM and OCR**.
 
-### 📈 Stock Price Prediction
-Hybrid XGBoost-LSTM approach for stock price forecasting using historical time-series data.
+Extracts information such as agreement dates, agreement value, renewal notice period, and contracting parties.
 
-### 🖥️ CPU Scheduler
-C++ implementation and simulation of multiple CPU scheduling algorithms.
+**Tech:** Python, Gemini API, OCR, LLM
+
+---
+
+### ⚡ Power System Load Type Prediction
+
+Machine learning project to classify industrial power system load conditions into **Light Load, Medium Load, and Maximum Load**.
+
+Implemented time-based validation and compared multiple classification algorithms, with **Random Forest achieving 91.87% accuracy**.
+
+**Tech:** Python, Scikit-Learn, Pandas, NumPy, Matplotlib
+
+---
+
+### 📈 Stock Price Prediction using XGBoost-LSTM
+
+Developed a hybrid **XGBoost-LSTM model** for stock price forecasting using historical time-series data.
+
+XGBoost was used for feature selection and LSTM for sequential price forecasting.
+
+**Tech:** Python, TensorFlow, XGBoost, Pandas, NumPy
+
+---
+
+### 🖥️ CPU Scheduling Simulator
+
+C++ implementation of multiple CPU scheduling algorithms including **FCFS, SJF, Priority Scheduling, Round Robin, and HRRN**.
+
+Calculates waiting time, turnaround time, and other scheduling performance metrics.
+
+**Tech:** C++, Data Structures, Operating Systems
 
 ## 🛠️ Tech Stack
 
-Python | C++ | Scikit-Learn | TensorFlow | Pandas | NumPy | OpenCV | Git | GitHub
+### Languages
+
+`Python` `C++` `C` `SQL`
+
+### Machine Learning & AI
+
+`Scikit-Learn` `TensorFlow` `PyTorch` `XGBoost` `YOLO` `OpenCV`
+
+### Data & Scientific Computing
+
+`Pandas` `NumPy` `Matplotlib`
+
+### Tools
+
+`Git` `GitHub` `Jupyter Notebook` `VS Code`
+
+## 📚 Relevant Coursework
+
+- Data Structures and Algorithms
+- Artificial Intelligence
+- Database Management Systems
+- Object-Oriented Programming
+- Time Series Analysis
+- Linear Algebra
+- Numerical Methods
 
 ## 📫 Connect With Me
 
-- LinkedIn: Add LinkedIn profile here## Hi there 👋
+- 📧 Email: devenderkumar9th@gmail.com
+- 💼 LinkedIn: www.linkedin.com/in/devenderkumar2003
 
-<!--
-**devenderkumar212003/devenderkumar212003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⭐ Always interested in learning, building, and exploring new problems in Machine Learning and Software Development.
